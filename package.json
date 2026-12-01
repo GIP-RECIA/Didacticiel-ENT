@@ -30,7 +30,7 @@
     "@types/query-selector-shadow-dom": "^1.0.4",
     "@typescript/native": "npm:typescript@^7.0.2",
     "@uportal/open-id-connect": "^1.40.2",
-    "commit-and-tag-version": "^13.3.0",
+    "commit-and-tag-version": "^13.5.0",
     "driver.js": "^1.10.2",
     "eslint": "^10.14.0",
     "eslint-plugin-format": "^2.0.1",
